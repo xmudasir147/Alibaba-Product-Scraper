@@ -1,2 +1,19 @@
 # Alibaba-Product-Scraper
 Recently, I have developed a most powerful automation tool Alibaba Product Scraper v3.0 to Extract Product Title, Prices, SKU, Images &amp; much More Data from alibaba.com. This video demonstrates all of its features, workflow, and results.
+
+# Key features:
+- Get Keywords, Product urls, or store urls list as the input from the user
+- Scrape product details one by one with the capability of captcha or blocking issues
+- Export the data completion automatically, user can also export anytime manually
+- Saves all time data into the SQLite3 Database
+- Notify user on email about the progress of scraping if user is far away from the pc
+- Notify user on email when it gets completed
+- Auto updates system
+
+# Technologies used:
+- C#
+- Selenium
+- SQLite3
+- DevExpress
+- Windows Forms
+
