@@ -1,8 +1,10 @@
 # Alibaba-Product-Scraper
 Recently, I have developed a most powerful automation tool Alibaba Product Scraper v3.0 to Extract Product Title, Prices, SKU, Images &amp; much More Data from alibaba.com.
 
-# Demo Video: https://youtu.be/6EWxii37jRc
-# Download Link: https://drive.google.com/file/d/1b4wkXNKaytRWikJxN-apmb2ESKrKhJV3/view?usp=drive_link
+# Demo Video:
+https://youtu.be/6EWxii37jRc
+# Download Link:
+https://drive.google.com/file/d/1b4wkXNKaytRWikJxN-apmb2ESKrKhJV3/view?usp=drive_link
 
 # Key features:
 - Get Keywords, Product urls, or store urls list as the input from the user
